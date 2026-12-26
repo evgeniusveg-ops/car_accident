@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Данные (зависят от выбора: скачивать или нет)
+data/
+
+# Прочее
+.DS_Store
+*.log

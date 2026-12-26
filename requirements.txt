@@ -1,0 +1,11 @@
+pandas
+sqlalchemy
+psycopg2-binary
+phik
+scikit-learn
+optuna
+catboost
+shap
+matplotlib
+seaborn
+jupyter
